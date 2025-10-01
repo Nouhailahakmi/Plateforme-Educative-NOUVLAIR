@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Aoboshi+One&display=swap');
+
+
+#btnRetourAuxCompetence{
+    padding: 8px 10px;
+    margin: 2px;
+    margin-top: 30px;
+    border: 0px;
+    border-radius: 12px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #1E3B8A;
+    background-color: #a3b6f492;
+}
+
+#btnRetourAuxCompetence:hover{
+    background-color: #7694f792;
+    box-shadow: 0 4px 10px #30303033; 
+    transform: translateX(-4px);
+    cursor: pointer; 
+}
+#nomFiliere{
+    font-family: 'Aoboshi One', serif;
+    text-align: center;
+    font-size: 38px;
+    background: linear-gradient(to right, #0075FB, #06044F);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 0.5rem;
+    font-weight: normal;
+}
+#titreCompetence{
+    font-family: "Arizona Mix", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color:  #07044f;
+}
+#nomCompetence{
+    color: #0075FB;
+}
+#textGuide{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    
+}
+#titre{
+    color: blue;
+}
+#mainExerceces{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#exercices{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 80px; 
+    font-size: 16px;
+    
+}
+#exerciceComposant{
+    display: flex;
+    justify-content: space-between;
+    width: 450px;
+    height: 130px;
+    border: 2px solid #0049A3;
+    border-radius: 12px;
+    background-color: #DEEEFE;
+    padding: 30px;
+}
+
+#exerciceTitre{
+    font-size: 25px;
+    font-family:Arial, Helvetica, sans-serif;
+    position: relative;
+    bottom: 23px;
+    text-align: center;
+    color: #0049A3;
+}
+#exerciceDetail1{
+    width: 500px;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+#exerciceDetail2{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 6px;
+    font-weight:bold;
+    color: #010032dd;
+}
+#exerciceDuree{
+    margin-left: 5px;
+    margin-right: 20px;
+    text-align: center;
+}
+#exerciceNbrQst{
+    margin-left: 10px;
+    color: #010032dd;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:bold;
+}
+#NbrQstComposant{
+    position: relative;
+    top: 10px;
+}
+#typeExercice{
+    text-align: center;
+}
+
+#btnCommencerExercice{
+    padding: 8px 20px;
+    position: relative;
+    top: 50px;
+    background-color: #050365;
+    color: #fff;
+    border: 2px solid #0049A3;
+    border-radius: 20px;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#btnCommencerExercice:hover{
+    background-color: #0d0b89;
+    box-shadow: 0 4px 10px #00000033; 
+    transform: translateY(.5px);
+    cursor: pointer;
+}
+#line{
+    width: 200px;
+    height: 2px;
+    background-color: black;
+    position: relative;
+    top: 50%;
+    rotate: 90deg;
+}
+
+
+@media (max-width: 1122px) {
+    #exercices{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr); 
+        gap: 20px; 
+    }
+    #exerciceComposant{
+        display: flex;
+        justify-content: space-between;
+        width: 450px;
+        height: 90px;
+        border: 2px solid #0049A3;
+        border-radius: 12px;
+        background-color: #DEEEFE;
+        padding: 30px;
+    }
+    #exerciceTitre{
+        font-size: 20px;
+        font-family:Arial, Helvetica, sans-serif;
+        position: relative;
+        bottom: 23px;
+        text-align: center;
+        color: #0049A3;
+    }
+    #NbrQstComposant{
+        position: relative;
+        top: 0px;
+    }
+    #btnCommencerExercice{
+        padding: 8px 20px;
+        position: relative;
+        top: 30px;
+        background-color: #050365;
+        color: #fff;
+        border: 2px solid #0049A3;
+        border-radius: 20px;
+        font-size: 15px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  position: relative;
+}
+.loading::after {
+  content: '';
+  display: inline-block;
+  margin-left: 0.75rem;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #dbeafe;
+  border-radius: 50%;
+  border-top-color: #3b82f6;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,447 @@
+{
+  "filieres": [
+    {
+      "id": 1,
+      "nom": "Développement Digital",
+      "description": "Formation aux métiers du développement web et mobile",
+      "modules": [
+        {
+          "id": 1,
+          "nom": "Adopter l'approche agile",
+          "description": "Maîtriser la méthodologie agile et ses outils",
+          "competences": [
+            {
+              "id": 1,
+              "nom": "Analyser le cahier des charges",
+              "description": "Savoir interpréter et analyser les besoins clients",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Compréhension des besoins"
+                },
+                {
+                  "id": 2,
+                  "titre": "Identification des priorités"
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "nom": "Préparer le projet",
+              "description": "Organiser et planifier les étapes du projet",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Planification initiale"
+                },
+                {
+                  "id": 2,
+                  "titre": "Création du backlog"
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "nom": "Appréhender la méthodologie agile Scrum",
+              "description": "Comprendre et appliquer les principes de Scrum",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Les rôles en Scrum"
+                },
+                {
+                  "id": 2,
+                  "titre": "Cycle de Sprint"
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "nom": "Manipuler l'outil de gestion de projet Agile",
+              "description": "Utiliser efficacement Jira/Scrum pour la gestion de projet",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Création d'un tableau Kanban"
+                },
+                {
+                  "id": 2,
+                  "titre": "Suivi des sprints"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "nom": "Préparer un projet web",
+          "description": "Conception et planification de projets web",
+          "competences": [
+            {
+              "id": 5,
+              "nom": "Analyser les besoins clients",
+              "description": "Comprendre et documenter les attentes du client",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Analyse des besoins"
+                },
+                {
+                  "id": 2,
+                  "titre": "Comprendre le cahier des charges"
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "nom": "Créer un wireframe",
+              "description": "Concevoir la maquette fonctionnelle du site",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Création de wireframe"
+                },
+                {
+                  "id": 2,
+                  "titre": "Analyse d'un exemple de wireframe"
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "nom": "Rédiger les spécifications techniques",
+              "description": "Documenter les aspects techniques du projet",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Rédaction de spécifications"
+                },
+                {
+                  "id": 2,
+                  "titre": "Structurer un document technique"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "nom": "Développement front-end",
+          "description": "Création d'interfaces utilisateur web",
+          "competences": [
+            {
+              "id": 8,
+              "nom": "Maîtriser HTML5/CSS3",
+              "description": "Créer des pages web responsives",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Structure HTML de base"
+                },
+                {
+                  "id": 2,
+                  "titre": "Mise en page CSS"
+                }
+              ]
+            },
+            {
+              "id": 9,
+              "nom": "Programmer en JavaScript",
+              "description": "Développer des fonctionnalités interactives",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Fonctions JavaScript"
+                },
+                {
+                  "id": 2,
+                  "titre": "Manipulation du DOM"
+                }
+              ]
+            },
+            {
+              "id": 10,
+              "nom": "Utiliser React",
+              "description": "Créer des applications web modernes avec React",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Composants React"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "Qst1",
+                  "enonce": "Création d'un Compteur de Clics React",
+                  "description": "Créez un compteur interactif qui s'incrémente à chaque clic sur un bouton en utilisant le hook useState pour gérer l'état du composant. Vous devrez initialiser l'état, créer un bouton interactif et afficher le résultat.",
+                  "feedback": "D'abord initialiser l'état, puis créer l'interaction, et enfin afficher le résultat. Cette structure est fondamentale en React.",
+                  "duree_max": "02:00",
+                  "score_max": "2",
+                  "type": "mise_en_ordre",
+                  "competence": "Gestion de l'état dans React",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "description": "Afficher le nombre de clics dans l'interface.",
+                      "contenu": "return <div>Clics: {count}</div>;",
+                      "ordre": 3
+                    },
+                    {
+                      "id": 2,
+                      "description": "Initialiser l'état du compteur avec useState.",
+                      "contenu": "const [count, setCount] = useState(0);",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 3,
+                      "description": "Créer le bouton qui incrémente le compteur.",
+                      "contenu": "<button onClick={() => setCount(count + 1)}>Cliquer</button>",
+                      "ordre": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "Qst2",
+                  "enonce": "Affichage d'une Liste avec map()",
+                  "description": "Transformez un tableau de données en liste HTML dynamique en utilisant la méthode map() de JavaScript. Vous allez créer le tableau de données, le convertir en éléments React, puis l'afficher dans une structure HTML appropriée.",
+                  "feedback": "Définir les données, les transformer, puis les afficher. C'est le flux de données typique dans une application React.",
+                  "duree_max": "02:00",
+                  "score_max": "2",
+                  "type": "mise_en_ordre",
+                  "competence": "Rendu de listes en React",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "description": "Créer le tableau de fruits.",
+                      "contenu": "const fruits = ['Pomme', 'Banane', 'Orange'];",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 2,
+                      "description": "Afficher la liste dans le DOM.",
+                      "contenu": "return <ul>{fruitsList}</ul>;",
+                      "ordre": 3
+                    },
+                    {
+                      "id": 3,
+                      "description": "Transformer le tableau en éléments de liste.",
+                      "contenu": "const fruitsList = fruits.map(fruit => <li>{fruit}</li>);",
+                      "ordre": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "Qst3",
+                  "enonce": "Message de Bienvenue Dynamique",
+                  "description": "Créez un formulaire qui met à jour en temps réel un message de bienvenue basé sur le nom saisi par l'utilisateur. Vous devrez gérer l'état du nom, créer un champ de saisie contrôlé et afficher un message personnalisé.",
+                  "feedback": "D'abord l'état, puis l'input pour la saisie, et enfin l'affichage. C'est le pattern standard pour les formulaires React.",
+                  "duree_max": "02:00",
+                  "score_max": "2",
+                  "type": "mise_en_ordre",
+                  "competence": "Formulaires contrôlés en React",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "description": "Créer l'état pour le nom.",
+                      "contenu": "const [nom, setNom] = useState('');",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 2,
+                      "description": "Ajouter le champ de saisie.",
+                      "contenu": "<input value={nom} onChange={e => setNom(e.target.value)} />",
+                      "ordre": 2
+                    },
+                    {
+                      "id": 3,
+                      "description": "Afficher le message personnalisé.",
+                      "contenu": "<p>Bonjour {nom || 'visiteur'}!</p>",
+                      "ordre": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "Qst4",
+                  "enonce": "Interrupteur ON/OFF React",
+                  "description": "Développez un bouton qui bascule entre les états ON et OFF et affiche son état actuel. Vous allez créer un état booléen, un bouton pour le modifier et un affichage conditionnel de l'état.",
+                  "feedback": "Initialisation de l'état, création du bouton de bascule, puis affichage conditionnel. C'est une excellente approche pour les composants à état binaire.",
+                  "duree_max": "02:00",
+                  "score_max": "2",
+                  "type": "mise_en_ordre",
+                  "competence": "Rendu conditionnel en React",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "description": "Ajouter le bouton pour basculer l'état.",
+                      "contenu": "<button onClick={() => setAllume(!allume)}>Cliquez</button>",
+                      "ordre": 2
+                    },
+                    {
+                      "id": 2,
+                      "description": "Initialiser l'état de l'interrupteur.",
+                      "contenu": "const [allume, setAllume] = useState(false);",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 3,
+                      "description": "Afficher l'état actuel.",
+                      "contenu": "<div>État: {allume ? 'ON' : 'OFF'}</div>",
+                      "ordre": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "Qst5",
+                  "enonce": "Compteur avec Boutons Plus/Moins",
+                  "description": "Développez un compteur numérique avec deux boutons pour incrémenter et décrémenter sa valeur. Vous devrez gérer un état numérique, créer les boutons de contrôle et afficher la valeur actuelle.",
+                  "feedback": "D'abord l'état, puis les contrôles, et enfin l'affichage. Cette structure rend le code clair et maintenable.",
+                  "duree_max": "02:00",
+                  "score_max": "2",
+                  "type": "mise_en_ordre",
+                  "competence": "Gestion des évènements(Events)",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "description": "Créer l'état du compteur.",
+                      "contenu": "const [compte, setCompte] = useState(0);",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 3,
+                      "description": "Ajouter les boutons plus et moins.",
+                      "contenu": "<div>\n  <button onClick={() => setCompte(compte + 1)}>+</button>\n  <button onClick={() => setCompte(compte - 1)}>-</button>\n</div>",
+                      "ordre": 2
+                    },
+                    {
+                      "id": 2,
+                      "description": "Afficher la valeur actuelle.",
+                      "contenu": "<div>Valeur: {compte}</div>",
+                      "ordre": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "Qst6",
+                  "enonce": "Quelle boucle est utilisée pour itérer un tableau ?",
+                  "duree_max": "00:10:00",
+                  "score_max": "14",
+                  "type": "QCM",
+                  "feedback": "Utilisez for ou forEach",
+                  "competence": "Maîtriser la syntaxe JavaScript et ses notions fondamentales",
+                  "reponse_questions": [
+                    {
+                      "id": 3,
+                      "contenu": "forEach",
+                      "estCorrect": true
+                    },
+                    {
+                      "id": 4,
+                      "contenu": "while",
+                      "estCorrect": false
+                    },
+                    {
+                      "id": 5,
+                      "contenu": "do-while",
+                      "estCorrect": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "nom": "Développement back-end",
+          "description": "Développement côté serveur",
+          "competences": [
+            {
+              "id": 11,
+              "nom": "Programmer en PHP",
+              "description": "Développer des applications serveur en PHP",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Fonctions PHP"
+                },
+                {
+                  "id": 2,
+                  "titre": "Gestion des formulaires"
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "nom": "Gérer une base de données",
+              "description": "Concevoir et manipuler des bases de données MySQL",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Requêtes SQL"
+                },
+                {
+                  "id": 2,
+                  "titre": "Relations entre tables"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "Qst7",
+                  "enonce": "Requête SQL de base",
+                  "description": "Remettez dans l'ordre les éléments pour former une requête SQL valide.",
+                  "feedback": "Une requête SELECT basique suit une structure logique qui commence par SELECT (quelles colonnes récupérer), puis FROM (quelle table utiliser), enfin WHERE (quelles conditions appliquer).",
+                  "duree_max": "01:30",
+                  "score_max": "2",
+                  "type": "vertical_mise_en_ordre",
+                  "competence": "Construction de requêtes SQL",
+                  "reponse_questions": [
+                    {
+                      "id": 1,
+                      "contenu": "SELECT",
+                      "ordre": 1
+                    },
+                    {
+                      "id": 2,
+                      "contenu": "users",
+                      "ordre": 4
+                    },
+                    {
+                      "id": 3,
+                      "contenu": "*",
+                      "ordre": 2
+                    },
+                    {
+                      "id": 4,
+                      "contenu": "age > 18",
+                      "ordre": 5
+                    },
+                    {
+                      "id": 5,
+                      "contenu": "FROM",
+                      "ordre": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 13,
+              "nom": "Créer une API REST",
+              "description": "Développer des services web RESTful",
+              "exercices": [
+                {
+                  "id": 1,
+                  "titre": "Structure REST"
+                },
+                {
+                  "id": 2,
+                  "titre": "Authentification API"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

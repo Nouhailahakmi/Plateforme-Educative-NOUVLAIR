@@ -1,0 +1,94 @@
+.resultatExercice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 20px; 
+    font-family: 'Aoboshi One', serif;
+}
+.resultatExercice p{
+    margin: 0;
+    padding: 0;
+}
+.resultatExercice p:nth-of-type(1){
+    font-size: 40px;
+   
+}
+.icon{
+    font-size: 100px;
+    margin: 20px;
+}
+.faX_Icon{
+    color: #ff0000;
+}
+.faCheck_Icon{
+    color: #0d8e2f;
+}
+.btn_container{
+    display: flex;
+    gap: 10px; 
+}
+.btn{
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px 60px;
+    border: 1px solid #0075fb;
+    border-radius: 20px;
+    background-color: transparent;
+    letter-spacing: 1px;
+}
+
+.btn_isValide:hover{
+    outline: 4px solid #17387e4b;
+    border: 1px solid #0075fb; 
+    transition: outline .2s linear;
+}
+.btn_isNotValide{
+    background-color: #17377e;
+    color: #ffffff;
+}
+.btn_isNotValide:hover{
+    background-color: #06044f;
+}
+.btn_historique {
+    font-size: 16px;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    color: white;
+    border: 2px solid #0062d3;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #1f4cac 0%, #0b3197 50%, #1e40af 100%);
+    letter-spacing: 1px;
+}
+.btn_historique:hover{
+    outline: 4px solid #17387e4b;
+    border: 1px solid #146fd6; 
+    transition: outline .2s linear;
+    background-color: #06044f;
+}
+.loading {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  position: relative;
+}
+.loading::after {
+  content: '';
+  display: inline-block;
+  margin-left: 0.75rem;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #dbeafe;
+  border-radius: 50%;
+  border-top-color: #3b82f6;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

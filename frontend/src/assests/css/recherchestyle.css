@@ -1,0 +1,209 @@
+/* Import de la police */
+@import url('https://fonts.googleapis.com/css2?family=Aoboshi+One&display=swap');
+
+
+/* Variables pour les couleurs */
+:root {
+  --blue-50: #eff6ff;
+  --blue-border: #0049a35f;
+  --blue-700: #092d81;
+  --blue-dark: #17377e;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-500: #6b7280;
+  --gray-600: #191b1e;
+  --white: #ffffff;
+  --background-light: #F5FAFF;
+  --gradient-title: linear-gradient(90deg, #0075fb 0%, #06044f 100%);
+  --gradient-button: linear-gradient(90deg, #2964e4 32%, #17377e 100%);
+}
+
+/* Layout général */
+body {
+  font-family: 'Aoboshi One', serif;
+  background-color: var(--white);
+  color: var(--gray-600);
+}
+
+.container {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* En-tête */
+.header-title {
+  text-align: center;
+  font-size: 38px;
+  background: var(--gradient-title);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+  font-weight: normal;
+}
+
+.header-description {
+  text-align: center;
+  color: var(--gray-600);
+  font-size: 20px;
+  margin-bottom: 2rem;
+}
+
+/* Zone principale */
+.main-area {
+  background-color: var(--background-light);
+  border-radius: 20px;
+  padding: 1.5rem;
+  border: 1px solid var(--blue-border);
+}
+
+/* Barre de recherche */
+.search-container {
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--gray-200);
+  font-family: 'Aoboshi One', serif;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+  margin: 0;
+  box-sizing: border-box;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: var(--blue-dark);
+}
+
+/* Grille de contenu */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* Boutons de section */
+.section-button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+  background: var(--gradient-button);
+  color: var(--white);
+  font-family: 'Aoboshi One', serif;
+  font-size: 20px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.section-button:hover {
+  opacity: 0.9;
+}
+
+/* Liste des items */
+.item-list {
+  border: none;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: transparent;
+  border-bottom: 1px solid var(--blue-dark);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.list-item:last-child {
+  border-bottom: 1px solid var(--blue-dark);
+}
+
+.list-item:hover {
+  background-color: rgba(23, 55, 126, 0.05);
+}
+
+.list-item.selected {
+  background-color: rgba(23, 55, 126, 0.05);
+}
+
+.item-description {
+  color: var(--gray-500);
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.item-arrow {
+  font-size: 1.5rem;
+  color: var(--blue-dark);
+  transition: transform 0.3s ease;
+}
+
+/* Animation de la flèche */
+.item-arrow.rotated {
+  transform: rotate(90deg);
+}
+
+/* Message par défaut */
+.default-message {
+  color: var(--gray-500);
+  font-size: 0.875rem;
+  padding: 1rem;
+  text-align: center;
+}
+.item-list a{
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .container {
+    padding: 1rem;
+  }
+}
+.item-list a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  position: relative;
+}
+.loading::after {
+  content: '';
+  display: inline-block;
+  margin-left: 0.75rem;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #dbeafe;
+  border-radius: 50%;
+  border-top-color: #3b82f6;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
